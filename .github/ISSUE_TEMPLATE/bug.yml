@@ -1,0 +1,69 @@
+name: Bug report
+description: Something is broken. File a bug report.
+title: "bug: "
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to file a bug. Please fill in as much as
+        you can — reproducible bugs get fixed much faster.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: A clear, specific description of what went wrong.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      description: Numbered list. Start from a clean state.
+      placeholder: |
+        1. Open terminal at /terminal
+        2. Scan SKU 12345
+        3. Press Tender
+        4. ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: App version / commit SHA
+    validations:
+      required: true
+  - type: dropdown
+    id: environment
+    attributes:
+      label: Environment
+      options:
+        - Terminal (production)
+        - Terminal (staging)
+        - Local development
+        - CI
+    validations:
+      required: true
+  - type: textarea
+    id: hardware
+    attributes:
+      label: Hardware (if relevant)
+      placeholder: "Printer: Epson TM-m30II · Scanner: Honeywell 1900 · Card reader: Stripe M2"
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant logs
+      description: "Paste JSON logs with correlationId. **Redact any PII/PAN.**"
+      render: shell

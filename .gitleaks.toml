@@ -1,0 +1,25 @@
+[allowlist]
+description = "Files that legitimately contain placeholder keys"
+paths = [
+  '''\.env\.example$''',
+  '''CLAUDE\.md$''',
+  '''docs/.*\.md$''',
+]
+
+[[rules]]
+id = "pan-like"
+description = "Potential PAN (13-19 digits)"
+regex = '''\b(?:\d[ -]*?){13,19}\b'''
+tags = ["pci", "critical"]
+
+[[rules]]
+id = "stripe-live-key"
+description = "Stripe live secret key"
+regex = '''sk_live_[0-9a-zA-Z]{24,}'''
+tags = ["stripe", "critical"]
+
+[[rules]]
+id = "stripe-restricted-key"
+description = "Stripe restricted key"
+regex = '''rk_live_[0-9a-zA-Z]{24,}'''
+tags = ["stripe", "critical"]

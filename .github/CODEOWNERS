@@ -1,0 +1,22 @@
+# Code owners — auto-assigned reviewers.
+# Syntax: https://docs.github.com/en/repositories/managing-your-repositories-settings-and-features/customizing-your-repository/about-code-owners
+
+# Default owner for everything
+*                               @sainikhiljuluri
+
+# Security-sensitive paths — require explicit review
+/.claude/settings.json          @sainikhiljuluri
+/.claude/settings.local.json    @sainikhiljuluri
+/.mcp.json                      @sainikhiljuluri
+/.gitignore                     @sainikhiljuluri
+/.github/                       @sainikhiljuluri
+/SECURITY.md                    @sainikhiljuluri
+
+# Money, payments, tax, audit — the "do not break" zones
+/src/domain/money/              @sainikhiljuluri
+/src/domain/tax/                @sainikhiljuluri
+/src/domain/sale/               @sainikhiljuluri
+/src/payments/                  @sainikhiljuluri
+/src/fiscal/                    @sainikhiljuluri
+/src/audit/                     @sainikhiljuluri
+/src/db/migrations/             @sainikhiljuluri

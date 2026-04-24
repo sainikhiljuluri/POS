@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security vulnerability
+    url: https://github.com/sainikhiljuluri/pos/security/advisories/new
+    about: Do NOT file security issues in public. Use GitHub Security Advisories or email security@pos.local.
